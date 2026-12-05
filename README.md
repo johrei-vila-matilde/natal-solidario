@@ -40,7 +40,9 @@ APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycb.../exec",
 
 1. Crie um repositório no GitHub e envie esta pasta (`index.html`, `css/`, `js/`, `assets/`, `.nojekyll`; a pasta `apps-script/` pode ir junto, é só documentação).
 2. No repositório: **Settings ▸ Pages ▸ Build and deployment ▸ Deploy from a branch**, branch `main`, pasta `/ (root)`.
-3. Em 1–2 minutos o endereço aparece ali (`https://SEU-USUARIO.github.io/NOME-DO-REPO/`).
+3. Em 1–2 minutos o endereço aparece ali (`https://NOME-DA-ORGANIZACAO.github.io/NOME-DO-REPO/`).
+
+**Endereço atual:** https://johrei-vila-matilde.github.io/natal-solidario-vm/ (repositório `natal-solidario-vm` na organização `johrei-vila-matilde`). O repositório **não** usa o nome `johrei-vila-matilde.github.io`, que ocuparia o endereço raiz da organização e deixaria os outros projetos sem lugar. Cada novo projeto da organização ganha o próprio endereço: `https://johrei-vila-matilde.github.io/NOME-DO-OUTRO-REPO/`.
 
 ## Testar sem gravar nada
 
